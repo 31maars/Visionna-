@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vision NA - Streetwear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0a0a0a;
+      color: white;
+    }header {
+  background: black;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px;
+  background: #111;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #888;
+}
+
+.hero {
+  height: 400px;
+  background: url('https://images.unsplash.com/photo-1523398002811-999ca8dec234') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+}
+
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background: #111;
+  padding: 20px;
+  width: 200px;
+}
+
+.product img {
+  width: 100%;
+}
+
+button {
+  background: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #888;
+  color: white;
+}
+
+.ai-box {
+  background: #111;
+  margin: 40px;
+  padding: 20px;
+}
+
+footer {
+  background: black;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: green;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+  </style>
+</head>
+<body><header>
+  VISION NA
+</header><nav>
+  <a href="#">Home</a>
+  <a href="#">Shop</a>
+  <a href="#">Contact</a>
+</nav><div class="hero">
+  <h1>STREETWEAR FOR THE VISIONARIES</h1>
+</div><div class="section">
+  <h2>Featured Products</h2>
+  <div class="products"><div class="product">
+  <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+  <h3>T-Shirt</h3>
+  <p>N$250</p>
+  <button onclick="order()">Order</button>
+</div>
+
+<div class="product">
+  <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c">
+  <h3>Hoodie</h3>
+  <p>N$450</p>
+  <button onclick="order()">Order</button>
+</div>
+
+  </div>
+</div><div class="ai-box">
+  <h2>AI Receptionist</h2>
+  <p>Status: Online</p>
+  <button onclick="talk()">Talk to AI</button>
+</div><footer>
+  © Vision NA 2026
+</footer><a class="whatsapp" href="https://wa.me/" target="_blank">WA</a>
+
+<script>
+
+function order(){
+  alert("AI Receptionist: Thank you for your order. We will contact you on WhatsApp.");
+}
+
+function talk(){
+  alert("AI Receptionist: Hello, welcome to Vision NA. How can I help you?");
+}
+
+</script></body>
+</html>
